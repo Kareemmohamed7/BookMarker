@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmarker</title>
+
+
+
+    <!-- CDN -->    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- CSS Files-->
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- css -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+
+    <section class="py-5 bookmarker">
+                <div class="container">
+                    <div class="row">
+                        <h1 >BookMarker</h1>
+                            <p>
+                                <i class="fa-solid fa-bookmark"></i>
+                                Bookmarker your favorite sites
+                                <i class="fa-solid fa-bookmark"></i>
+                            </p>
+                    
+
+                                <label for="">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                    Add Name Website</label>
+                                <input type="text"  class="form-control" placeholder="Website Name" id="websiteName">
+
+                                
+                                <label for="">
+                                    <i class="fa-regular fa-pen-to-square"></i>
+                                    Add URL Website</label>
+                                <input type="text"  class="form-control" placeholder="https//" id="websiteUrl">
+
+                                <div class="btns">
+                                    <button class="btn btn-warning mt-3 " onclick="addWebsite()">Add Website</button>
+                                </div>
+
+                        
+
+                            <table class="table mt-5 text-center table-bordered">
+                                <thead class="table"> 
+                                    <th>Website Name</th>
+                                    <!-- <th>Website URl</th> -->
+                                    <th>Visit</th>
+                                    <th>Delete</th>
+                                </thead>
+                                <tbody id="tBody">
+                                <!--   -->
+                                </tbody>
+                            </table>
+                
+                    </div>
+                </div>
+    </section>
+
+
+ 
+
+
+
+
+<!-- JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+
+
+body{
+    background-color: #6895D2;
+
+}
+
+h1{
+    text-align: center;
+    margin: 25px 0;
+    font-size: 35px;
+    font-style: italic;
+
+}
+p{
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+p i{
+    padding: 0 15px;
+    color: #D24545;
+}
+
+label{
+    margin:20px 0 ;
+    font-size: 15px;
+}
+input{
+    margin-bottom:40px;
+    background-color: #D24545;
+}
+.btns{
+    text-align: center;
+    margin: 40px 0;
+}
+
+
+
+
